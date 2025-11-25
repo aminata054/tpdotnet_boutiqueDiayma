@@ -37,3 +37,9 @@ Voici le chemin complet parcouru par l’application depuis le lancement jusqu�
 ## Lien vers l’exécutable
 
 https://drive.google.com/file/d/11ZVZD0sqk8W_emoRAKqcrGXm_6R4EhEW/view?usp=drive_link
+
+## Changements majeurs 
+
+### Intégration de la langue wolof
+
+![CoverFile](screen/langue-wolof.png)
